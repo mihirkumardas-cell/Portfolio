@@ -1,0 +1,4 @@
+::ffff:127.0.0.1 - - [13/Jun/2026 15:33:34] "GET / HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [13/Jun/2026 15:33:34] "GET /main.js HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [13/Jun/2026 15:33:34] "GET /style.css HTTP/1.1" 200 -
+::ffff:127.0.0.1 - - [13/Jun/2026 15:33:34] "GET /assets/Mihir-Resume.pdf HTTP/1.1" 200 -
